@@ -44,11 +44,13 @@ Users and their organizations remain responsible for reviewing the results, vali
 
 ## 5. Data and Privacy
 
-The application's handling of information is described in its Privacy Policy:
+The application's collection, use, storage, and handling of information are described in its Privacy Policy:
 
-https://cdawoodshareef-cell.github.io/shipsense-ai-policies/privacy-policy.html
+[ShipSense AI Privacy Policy](https://cdawoodshareef-cell.github.io/shipsense-ai-policies/privacy-policy.html)
 
-By using ShipSense AI, you acknowledge that the application accesses and stores information as described in that policy and as permitted by the Atlassian permissions granted to it.
+By installing or using ShipSense AI, you acknowledge that the application accesses and stores information as described in that Privacy Policy and in accordance with the permissions granted through Atlassian.
+
+Your use of ShipSense AI is also subject to the applicable Atlassian terms and privacy policies.
 
 ## 6. Availability and Changes
 
