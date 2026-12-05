@@ -53,4 +53,31 @@ The developer does not sell personal information or use it for advertising.
 
 Saved decisions and historical snapshots remain in application storage until they are removed through an applicable administrative or platform process.
 
-ShipSense AI currently does not provide a self-service feature
+ShipSense AI currently does not provide a self-service feature for deleting individual decision records.
+
+For questions or requests concerning stored application information, contact:
+
+**cdawoodshareef@gmail.com**
+
+## 7. Data Security
+
+ShipSense AI uses Atlassian Forge platform capabilities and the permissions declared by the application to access and store information.
+
+No method of electronic storage or transmission can be guaranteed to be completely secure.
+
+## 8. User Responsibilities
+
+Users should only enter decision notes and rationales that they are authorized to store in their Jira environment.
+
+Users are responsible for ensuring that their use of ShipSense AI complies with their organization's policies and applicable laws.
+
+## 9. Changes to This Policy
+
+This Privacy Policy may be updated when the application or its data practices change. The latest version will be published in this repository.
+
+## 10. Contact
+
+For privacy questions or requests, contact:
+
+**Dawood Shareef**  
+**Email:** cdawoodshareef@gmail.com
