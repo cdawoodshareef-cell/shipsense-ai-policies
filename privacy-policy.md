@@ -49,16 +49,31 @@ The application does not request passwords or payment card information.
 
 The developer does not sell personal information or use it for advertising.
 
-## 6. Data Retention and Deletion Requests
+## 6. Data Retention and Deletion
 
-Saved decisions and historical snapshots remain in application storage until they are removed through an applicable administrative or platform process.
+ShipSense AI stores saved issue-level and release-level decisions and their associated snapshots in Atlassian Forge managed storage.
 
-ShipSense AI currently does not provide a self-service feature for deleting individual decision records.
+### User-initiated deletion
 
-For questions or requests concerning stored application information, contact:
+Users can delete saved decisions they created directly from the Decision Memory section of the app. Deletion is restricted to the original author, verified using the Jira account identifier associated with the saved decision.
 
-**cdawoodshareef@gmail.com**
+When a deletion succeeds, the decision is removed from the app's accessible storage and is no longer available through ShipSense AI.
 
+Some older decisions may not have a verifiable author identifier. These records may not support self-service deletion. Users can contact the developer at cdawoodshareef@gmail.com for assistance with applicable data requests.
+
+### Platform retention
+
+ShipSense AI uses Atlassian Forge Key-Value Store. Atlassian may retain a soft-deleted copy of data for a limited period under its data retention and recovery policies. Such copies are not accessible to ShipSense AI during normal operation and may be subject to Atlassian's recovery and disposal processes.
+
+Deletion from ShipSense AI should therefore not be interpreted as immediate permanent erasure from every platform backup or recovery system.
+
+### App uninstallation
+
+When ShipSense AI is uninstalled, its stored data is handled according to Atlassian Forge's hosted-storage lifecycle and retention policies.
+
+### Data requests
+
+For questions or requests concerning access, correction, or deletion of personal data, contact [cdawoodshareef@gmail.com](mailto:cdawoodshareef@gmail.com).
 ## 7. Data Security
 
 ShipSense AI uses Atlassian Forge platform capabilities and the permissions declared by the application to access and store information.
@@ -79,5 +94,8 @@ This Privacy Policy may be updated when the application or its data practices ch
 
 For privacy questions or requests, contact:
 
-**Dawood Shareef**  
-**Email:** cdawoodshareef@gmail.com
+**Dawood Shareef**
+
+**Email:** [cdawoodshareef@gmail.com](mailto:cdawoodshareef@gmail.com)
+
+
